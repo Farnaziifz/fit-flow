@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "IRANSans DN";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src:
+    url("./assets/fonts/Farsi_numerals/webFonts/fonts/woff2/iransansdnweblight.woff2") format("woff2"),
+    url("./assets/fonts/Farsi_numerals/webFonts/fonts/woff/iransansdnweblight.woff") format("woff"),
+    url("./assets/fonts/Farsi_numerals/webFonts/fonts/ttf/iransansdnweblight.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "IRANSans DN";
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src:
+    url("./assets/fonts/Farsi_numerals/webFonts/fonts/woff2/iransansdnweb.woff2") format("woff2"),
+    url("./assets/fonts/Farsi_numerals/webFonts/fonts/woff/iransansdnweb.woff") format("woff"),
+    url("./assets/fonts/Farsi_numerals/webFonts/fonts/ttf/iransansdnweb.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "IRANSans DN";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src:
+    url("./assets/fonts/Farsi_numerals/webFonts/fonts/woff2/iransansdnwebbold.woff2") format("woff2"),
+    url("./assets/fonts/Farsi_numerals/webFonts/fonts/woff/iransansdnwebbold.woff") format("woff"),
+    url("./assets/fonts/Farsi_numerals/webFonts/fonts/ttf/iransansdnwebbold.ttf") format("truetype");
+}
+
+@theme {
+  --font-serif: "IRANSans DN", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "IRANSans DN", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-warm-bg: #f5f5f0;
+  --color-warm-card: #ffffff;
+  --color-warm-olive: #3D5A45;
+  --color-warm-cream: #EAE7DC;
+  --color-warm-ink: #1a1a1a;
+  --color-warm-muted: #8e8e8e;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-warm-bg text-warm-ink;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.pill-image {
+  border-radius: 9999px;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+}
+
+.card {
+  @apply bg-warm-card rounded-[32px] shadow-sm border border-black/5;
+}
+
+.btn-olive {
+  @apply bg-warm-olive text-white rounded-full px-6 py-3 font-medium transition-all hover:opacity-90 active:scale-95;
+}
+
+.btn-outline {
+  @apply border border-warm-olive text-warm-olive rounded-full px-6 py-3 font-medium transition-all hover:bg-warm-olive/5 active:scale-95;
+}
+
+.input-field {
+  @apply w-full bg-warm-cream/30 border border-warm-olive/20 rounded-2xl px-4 py-3 focus:outline-none focus:border-warm-olive transition-colors;
+}
+
